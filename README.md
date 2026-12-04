@@ -1,18 +1,26 @@
 
-# Hey there, I’m Ananya! 
+<h1 align="center">
+        ᕼey, I'ᗰ ᗩᑎᗩᑎYᗩ !
+   <img src="./penguin.jpeg" height="35"/>
+</h1>
 
-🚀 Full-Stack Developer | B.Tech Computer Science Student | DS/AI Enthusiast
+
+---
+
+
+<h3 align="center">
+  Full-Stack Developer | B.Tech Computer Science Student | DS/AI Enthusiast
+</h3>
+
+---
 
 I care about writing clean, readable code and building things that actually look good 🎨
 
 My development journey started with frontend technologies and has expanded into full-stack development, where I work with React, Node.js, Express.js, and PostgreSQL. I also have a background in Python, Flask, FastAPI, and AI/ML.
 
 💻 Building full-stack web applications
-
 🧠 Interested in AI, Machine Learning & Data Science
-
 🔍 Exploring backend architecture, database design & REST APIs
-
 💼 Open to internships, opportunities & collaborations
 
 
@@ -58,13 +66,9 @@ A productivity application designed to help users organize tasks, manage project
 Tech Stack: React.js, Node.js, Express.js, PostgreSQL
 
 🔐 JWT-based user authentication
-
 📋 Task and project management
-
 🔗 REST API integration
-
 🗄️ PostgreSQL database integration
-
 🔍 Task filtering, sorting and organization
 
 🚑 MediAlert — Smart Emergency Response System
@@ -74,51 +78,20 @@ An ML-powered emergency response application designed to predict response times 
 Tech Stack: Python, Flask, Machine Learning, SQLite, HTML, CSS, JavaScript
 
 🤖 Machine learning-based response time prediction
-
 🏥 Hospital selection based on availability and distance
-
 📊 Emergency intake and patient information management
-
 🗄️ Database integration
-
-🌐 Personal Portfolio Website
-
-My own corner of the web — built from scratch with pure HTML & CSS.
-
-✅ HTML + CSS
-
-📱 Responsive Design
-
-🧼 Clean UI and performance-focused
-
-🛒 Amazon Clone (Landing Page)
-
-Recreated a real-world product landing page to sharpen my frontend layout skills 💪
-
-✅ HTML + CSS
-
-📦 Flexbox
-
-📐 Media Queries
-
-🧠 Real-world layout practice
 
 ---
 
 ## 📚 My Learning Journey
 
 🧱 HTML & CSS — Semantic markup, Flexbox, Grid and responsive design
-
 ⚡ JavaScript — DOM, events, asynchronous programming and API integration
-
 ⚛️ React — Components, hooks, state management and routing
-
 ⚙️ Backend Development — Node.js, Express.js, Flask and FastAPI
-
 🗄️ Databases — PostgreSQL, SQLite, SQL and database design
-
 🔗 Full-Stack Development — REST APIs, authentication and frontend-backend integration
-
 🤖 AI/ML — Machine learning fundamentals and predictive modeling
 
 🎯 Next Goal: Build more scalable full-stack applications, strengthen backend architecture and explore practical AI integration.
